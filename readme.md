@@ -5,7 +5,7 @@
 
 # Metabase Embedding React SDK nextjs sample apps
 
-This repository contains sample apps for Next.js 14 that uses Metabase Embedding SDK.
+This repository contains sample apps for Next.js 16 that use Metabase Embedding SDK.
 It includes an app using pages router and an app using the app router.
 
 Note: Please use Metabase version 57 or above to test these sample apps.
